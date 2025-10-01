@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOIGAN FOOD - Домашние полуфабрикаты</title>
+    
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="images/android-chrome-512x512.png">
+    <link rel="manifest" href="images/site.webmanifest">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="logo-container">
+            <div class="logo">
+                <img src="images/logo.jpg" alt="TOIGAN FOOD Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <div class="logo-fallback">🍽️</div>
+            </div>
+        </div>
+
+        <div class="buttons-grid">
+            <a href="https://wa.me/77769419119?text=Здравствуйте!%20Хочу%20оформить%20доставку" class="menu-button delivery-button">
+                <span class="button-title">Доставка</span>
+                <span class="button-subtitle">Оформить заказ</span>
+            </a>
+
+            <a href="menu.html" class="menu-button">
+                <span class="button-title">Меню</span>
+                <span class="button-subtitle">Наши блюда</span>
+            </a>
+
+            <a href="#" class="menu-button disabled" onclick="showComingSoon(event, 'Бонусная программа')">
+                <span class="button-title">Бонусная программа</span>
+                <span class="button-subtitle">Скоро запустим</span>
+            </a>
+
+            <a href="#" class="menu-button" onclick="openVacancies(event)">
+                <span class="button-title">Вакансии</span>
+                <span class="button-subtitle">Присоединяйтесь к нам</span>
+            </a>
+
+            <a href="#" class="menu-button" onclick="openCooperation(event)">
+                <span class="button-title">Сотрудничество</span>
+                <span class="button-subtitle">Работаем вместе</span>
+            </a>
+        </div>
+
+        <footer class="footer">
+            <p>© 2025 TOIGAN FOOD. Все права защищены.</p>
+            <p class="contact-info">
+                <a href="tel:+77769419119">+7 (776) 941-91-19</a>
+            </p>
+        </footer>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

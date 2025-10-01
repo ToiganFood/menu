@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню - TOIGAN FOOD</title>
+    
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="menu-style.css">
+</head>
+<body>
+    <div class="main-content container">
+        <div class="header">
+            <a href="index.html" class="back-button">
+                <span>←</span>
+                <span>Назад</span>
+            </a>
+            <div class="logo">
+                <img src="images/logo.jpg" alt="TOIGAN FOOD Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <div style="font-size: 32px; color: #8B5E3C; display: none;">🍽️</div>
+            </div>
+            <div class="brand-name-small">TOIGAN FOOD</div>
+            <div class="brand-description-small">Наше меню</div>
+        </div>
+
+        <div class="navigation" id="navigation">
+            <button class="nav-button active" onclick="showSection('bakery')" data-section="bakery">Выпечка</button>
+            <button class="nav-button" onclick="showSection('dumplings')" data-section="dumplings">Пельмени и манты</button>
+            <button class="nav-button" onclick="showSection('salads')" data-section="salads">Салаты</button>
+            <button class="nav-button" onclick="showSection('main')" data-section="main">Основные блюда</button>
+            <button class="nav-button" onclick="showSection('desserts')" data-section="desserts">Десерты</button>
+            <button class="nav-button" onclick="showSection('snacks')" data-section="snacks">Закуски</button>
+        </div>
+
+        <!-- Выпечка -->
+        <div id="bakery" class="food-section active">
+            <h2 class="section-title">Выпечка</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/chiabatta.jpg" alt="Чиабатта" onerror=" ">
+                    </div>
+                    <div class="product-name">Чиабатта</div>
+                    <div class="product-description">Бездрожжевой хлеб</div>
+                    <div class="product-weight">350 г</div>
+                    <div class="product-price">750 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/bread.jpg" alt="Бездрожжевой хлеб" onerror=" ">
+                    </div>
+                    <div class="product-name">Бездрожжевой хлеб</div>
+                    <div class="product-description">2 штуки</div>
+                    <div class="product-weight">—</div>
+                    <div class="product-price">150 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/croissant-chicken.jpg" alt="Круассан с курицей" onerror=" ">
+                    </div>
+                    <div class="product-name">Круассан с куриным филе</div>
+                    <div class="product-description">Классический круассан, крем чиз, копченая курица, лист салата, огурцы, помидоры</div>
+                    <div class="product-weight">—</div>
+                    <div class="product-price">2 000 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/croissant-salmon.jpg" alt="Круассан с семгой" onerror=" ">
+                    </div>
+                    <div class="product-name">Круассан с семгой</div>
+                    <div class="product-description">Классический круассан, крем чиз, семга, лист салата, огурцы, помидоры</div>
+                    <div class="product-weight">—</div>
+                    <div class="product-price">2 300 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/pancake-meat.jpg" alt="Блинчик с мясом" onerror=" ">
+                    </div>
+                    <div class="product-name">Блинчик с мясом и капустой</div>
+                    <div class="product-description">Говяжий фарш, капуста, лук</div>
+                    <div class="product-weight">1 шт</div>
+                    <div class="product-price">600 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/pancake-cottage.jpg" alt="Блинчик с творогом" onerror=" ">
+                    </div>
+                    <div class="product-name">Блинчик с творожной массой</div>
+                    <div class="product-description">Творожная масса с изюмом</div>
+                    <div class="product-weight">1 шт</div>
+                    <div class="product-price">500 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/cottage-rings.jpg" alt="Творожные кольца" onerror=" ">
+                    </div>
+                    <div class="product-name">Творожные кольца</div>
+                    <div class="product-description">Творожное наполнение, заварное тесто</div>
+                    <div class="product-weight">1 шт</div>
+                    <div class="product-price">350 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/donut-oreo.jpg" alt="Пончик Орео" onerror=" ">
+                    </div>
+                    <div class="product-name">Пончик Орео</div>
+                    <div class="product-description">С начинкой из печенья Орео</div>
+                    <div class="product-weight">—</div>
+                    <div class="product-price">850 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/donut-berry.jpg" alt="Пончик лесная ягода" onerror=" ">
+                    </div>
+                    <div class="product-name">Пончик лесная ягода</div>
+                    <div class="product-description">С начинкой из лесных ягод</div>
+                    <div class="product-weight">—</div>
+                    <div class="product-price">850 ₸</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Пельмени и манты -->
+        <div id="dumplings" class="food-section">
+            <h2 class="section-title">Пельмени и манты</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/pelmeni-ready.jpg" alt="Пельмени готовые" onerror=" ">
+                    </div>
+                    <div class="product-name">Пельмени с бульоном</div>
+                    <div class="product-description">Говяжий фарш с луком, подаются с бульоном</div>
+                    <div class="product-weight">150 г</div>
+                    <div class="product-price">2 500 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/pelmeni-frozen.jpg" alt="Пельмени полуфабрикат" onerror=" ">
+                    </div>
+                    <div class="product-name">Пельмени (полуфабрикат)</div>
+                    <div class="product-description">Говяжий фарш, лук</div>
+                    <div class="product-weight">1 кг</div>
+                    <div class="product-price">7 000 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/manti.jpg" alt="Манты" onerror=" ">
+                    </div>
+                    <div class="product-name">Манты (полуфабрикат)</div>
+                    <div class="product-description">Говяжий фарш, картофель, лук</div>
+                    <div class="product-weight">1 кг</div>
+                    <div class="product-price">5 500 ₸</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Салаты -->
+        <div id="salads" class="food-section">
+            <h2 class="section-title">Салаты</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/vinaigrette.jpg" alt="Винегрет" onerror=" ">
+                    </div>
+                    <div class="product-name">Винегрет</div>
+                    <div class="product-description">Свекла, горошек, квашеная капуста, морковь, лук, картофель</div>
+                    <div class="product-weight">300 г</div>
+                    <div class="product-price">1 500 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/olivier.jpg" alt="Оливье" onerror=" ">
+                    </div>
+                    <div class="product-name">Оливье</div>
+                    <div class="product-description">Картофель, горошек, морковь, отварное мясо конины, майонез, яйца, соленые огурцы</div>
+                    <div class="product-weight">300 г</div>
+                    <div class="product-price">2 000 ₸</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Основные блюда -->
+        <div id="main" class="food-section">
+            <h2 class="section-title">Основные блюда</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/liver-cake-500.jpg" alt="Печеночный торт 500г" onerror=" ">
+                    </div>
+                    <div class="product-name">Печеночный торт</div>
+                    <div class="product-description">Печень конины, молоко, мука, яйца, начинка: лук, морковь, чеснок, майонез</div>
+                    <div class="product-weight">500 г</div>
+                    <div class="product-price">3 500 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/liver-cake-1000.jpg" alt="Печеночный торт 1кг" onerror=" ">
+                    </div>
+                    <div class="product-name">Печеночный торт</div>
+                    <div class="product-description">Печень конины, молоко, мука, яйца, начинка: лук, морковь, чеснок, майонез</div>
+                    <div class="product-weight">1 кг</div>
+                    <div class="product-price">6 500 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/soup-noodles.jpg" alt="Суп лапша" onerror=" ">
+                    </div>
+                    <div class="product-name">Суп-лапша с говядиной</div>
+                    <div class="product-description">Говяжий бульон, мясо говядины, картофель, яичная лапша</div>
+                    <div class="product-weight">450 г</div>
+                    <div class="product-price">1 700 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/carbonara.jpg" alt="Паста карбонара" onerror=" ">
+                    </div>
+                    <div class="product-name">Паста карбонара с семгой</div>
+                    <div class="product-description">Спагетти Барилла, филе семги, шпинат, грибы, чеснок, сливки, пармезан, сливочное масло</div>
+                    <div class="product-weight">300 г</div>
+                    <div class="product-price">3 500 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/english-breakfast.jpg" alt="Английский завтрак" onerror=" ">
+                    </div>
+                    <div class="product-name">Английский завтрак</div>
+                    <div class="product-description">Две венские сосиски, грибы шампиньоны, два яйца, хашбраун, фасоль, помидоры, огурцы, лист салата, тост</div>
+                    <div class="product-weight">350 г</div>
+                    <div class="product-price">2 900 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/holodets.jpg" alt="Говяжий холодец" onerror=" ">
+                    </div>
+                    <div class="product-name">Говяжий холодец</div>
+                    <div class="product-description">Традиционный холодец из говядины</div>
+                    <div class="product-weight">300 г</div>
+                    <div class="product-price">1 920 ₸</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Десерты -->
+        <div id="desserts" class="food-section">
+            <h2 class="section-title">Десерты</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/chak-chak.jpg" alt="Чак-чак" onerror=" ">
+                    </div>
+                    <div class="product-name">Чак-чак</div>
+                    <div class="product-description">Восточная сладость</div>
+                    <div class="product-weight">100 г</div>
+                    <div class="product-price">800 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/tiramisu.jpg" alt="Тирамису" onerror=" ">
+                    </div>
+                    <div class="product-name">Тирамису</div>
+                    <div class="product-description">Классический итальянский десерт</div>
+                    <div class="product-weight">—</div>
+                    <div class="product-price">1 600 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/napoleon-small.jpg" alt="Наполеон" onerror=" ">
+                    </div>
+                    <div class="product-name">Наполеон (порция)</div>
+                    <div class="product-description">Классический торт Наполеон</div>
+                    <div class="product-weight">—</div>
+                    <div class="product-price">1 500 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/napoleon-big.jpg" alt="Наполеон целый" onerror=" ">
+                    </div>
+                    <div class="product-name">Наполеон (целый торт)</div>
+                    <div class="product-description">Классический торт Наполеон</div>
+                    <div class="product-weight">—</div>
+                    <div class="product-price">10 000 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/medovik-small.jpg" alt="Медовик" onerror=" ">
+                    </div>
+                    <div class="product-name">Медовик (порция)</div>
+                    <div class="product-description">Классический медовый торт</div>
+                    <div class="product-weight">—</div>
+                    <div class="product-price">1 350 ₸</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/medovik-big.jpg" alt="Медовик целый" onerror=" ">
+                    </div>
+                    <div class="product-name">Медовик (целый торт)</div>
+                    <div class="product-description">Классический медовый торт</div>
+                    <div class="product-weight">—</div>
+                    <div class="product-price">9 000 ₸</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Закуски -->
+        <div id="snacks" class="food-section">
+            <h2 class="section-title">Закуски</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/menu/pate.jpg" alt="Паштет" onerror=" ">
+                    </div>
+                    <div class="product-name">Паштет из печени конины</div>
+                    <div class="product-description">Печень конины, морковь, сливочное масло, лук, сливки</div>
+                    <div class="product-weight">200 г</div>
+                    <div class="product-price">2 200 ₸</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="menu-script.js"></script>
+</body>
+</html>
